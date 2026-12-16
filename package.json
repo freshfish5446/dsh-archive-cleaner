@@ -1,6 +1,6 @@
 {
   "name": "dsh-archive-cleaner",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "DeepSeek Harness has no delete feature yet — archiving only hides a session and leaves its log on disk forever. This plugin adds the missing delete: permanently remove the archived sessions you no longer need, from the sidebar's session menu or with the /purge-archived command.",
   "type": "module",
   "main": "index.js",
@@ -28,12 +28,12 @@
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.4",
-    "@deepseek-ai/dsh-commands": "^0.2.0-rc.1",
-    "@deepseek-ai/dsh-workspace": "^0.2.0-rc.1",
-    "@deepseek-ai/dsh-session-persistence": "^0.2.0-rc.1",
-    "@deepseek-ai/dsh-host-webserver": "^0.2.0-rc.1",
-    "@deepseek-ai/dsh-client-ui-renderer": "^0.2.0-rc.1",
-    "react": "^18.2.0"
+    "@deepseek-ai/dsh-commands": ">=0.2.0-rc.1 <0.4.0-0",
+    "@deepseek-ai/dsh-workspace": ">=0.2.0-rc.1 <0.4.0-0",
+    "@deepseek-ai/dsh-session-persistence": ">=0.2.0-rc.1 <0.4.0-0",
+    "@deepseek-ai/dsh-host-webserver": ">=0.2.0-rc.1 <0.4.0-0",
+    "@deepseek-ai/dsh-client-ui-renderer": ">=0.2.0-rc.1 <0.4.0-0",
+    "react": "^18.2.0 || ^19.3.1"
   },
   "repository": {
     "type": "git",

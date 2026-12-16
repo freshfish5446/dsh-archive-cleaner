@@ -35,7 +35,7 @@ DeepSeek Harness doesn't have a delete feature yet — this plugin gives you one
 
 ## 安装
 
-需要 dsh `0.2.x`（`0.2.0-rc.1` 起），profile 为 Web（依赖 `webServer` 与客户端 UI）。
+需要 dsh `0.2.x` 或 `0.3.x`（`0.2.0-rc.1` 起），profile 为 Web（依赖 `webServer` 与客户端 UI）。
 
 ```bash
 # 从 npm 装
@@ -60,7 +60,7 @@ dsh plugin --profile web add github:freshfish5446/dsh-archive-cleaner
 
 | 项目 | 要求 |
 | --- | --- |
-| dsh | `^0.2.0-rc.1`（`0.2.0` 正式版包含在内） |
+| dsh | `>=0.2.0-rc.1 <0.4.0-0`（涵盖 0.2.x 与 0.3.x；0.3.0-rc.2 已验证） |
 | profile | `web`（用到宿主的 `commands`、`workspaceRegistry`、`webServer` 服务） |
 | Node | `>=22` |
 
@@ -122,7 +122,7 @@ dsh plugin --profile web add dsh-archive-cleaner
 # restart dsh, then hard-refresh the page
 ```
 
-Requires dsh `^0.2.0-rc.1` and the `web` profile. Deletion is permanent — there is no trash.
+Requires dsh `>=0.2.0-rc.1 <0.4.0-0` (0.2.x and 0.3.x; validated on 0.3.0-rc.2) and the `web` profile. Deletion is permanent — there is no trash.
 
 ## License
 
